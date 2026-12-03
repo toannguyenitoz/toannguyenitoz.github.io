@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 784
-  views_display: 784 views
+  views_count: 797
+  views_display: 797 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 591
-  views_display: 591 views
+  views_count: 603
+  views_display: 603 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 238
-  views_display: 238 views
+  views_count: 240
+  views_display: 240 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 138
-  views_display: 138 views
+  views_count: 140
+  views_display: 140 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -166,8 +166,8 @@ items:
     called Windows Sandbox? You can safely test suspicious files, run unknown software,
     and open virus links with ZERO risk to you...
   published_date: '2026-10-10'
-  views_count: 39
-  views_display: 39 views
+  views_count: 43
+  views_display: 43 views
   is_pinned: false
 - title: Stop Edge From Stealing Your FPS in 10s! ⚡🎮
   youtube_id: c52lpBLqzmE
@@ -203,7 +203,7 @@ items:
   is_pinned: false
 - title: Unlock Secret "Applications" Master Folder in Windows 11! ⚡📁
   youtube_id: rCEB6ofi2Gs
-  duration: 01:00
+  duration: 00:57
   category: Shorts
   description: Stop digging through cluttered Windows menus or sluggish Settings pages!
     Did you know Windows 11 has a secret God Mode master folder that unifies and displays
@@ -241,8 +241,8 @@ items:
     "We''re sorry, but Excel has run into an error that is preventing it from working
     correctly. Excel will need to be closed as a resul...'
   published_date: '2026-10-08'
-  views_count: 201
-  views_display: 201 views
+  views_count: 204
+  views_display: 204 views
   is_pinned: false
 - title: PC Feeling Slower Lately? Clean This Secret Prefetch Cache! ⚡💻
   youtube_id: 5CiPDK7f-g4
@@ -309,7 +309,7 @@ items:
   is_pinned: false
 - title: Shut Down Laptop in 2 Sec Without a Mouse! (Win + X, U, U) 🛑⚡
   youtube_id: iOuB2AomGWE
-  duration: 01:00
+  duration: 00:46
   category: Shorts
   description: 'Shut Down Laptop in 2 Sec Without a Mouse! (Win + X, U, U) 🛑⚡ #Shorts'
   published_date: '2026-10-05'
@@ -548,7 +548,7 @@ items:
   is_pinned: false
 - title: Stop Clicking 3 Times to Shut Down! (Do This Instead) ⚡💻
   youtube_id: 2xrg9forcVU
-  duration: 01:00
+  duration: 00:30
   category: Shorts
   description: Tired of clicking Start, Power, then Shutdown every single time? Create
     a clean 1-click desktop shutdown button that turns off your PC instantly! ⚡💻
@@ -591,7 +591,7 @@ items:
   is_pinned: false
 - title: Can't Type in Windows Search Bar? Fix It in 5 Seconds! ⚡⌨️
   youtube_id: ungor7E-BAU
-  duration: 01:00
+  duration: 00:36
   category: Shorts
   description: 'Can''t type anything into your Windows 11 Search bar or Start menu?
     Don''t restart your computer or reinstall Windows! '
@@ -699,7 +699,7 @@ items:
   is_pinned: false
 - title: Secret Boot Configuration in Windows 11 You Didn't Know! 💻⚡
   youtube_id: OaYSWxTyLV4
-  duration: 01:00
+  duration: 00:36
   category: Shorts
   description: Want to see how Windows 11 really boots up behind the scenes? The Boot
     Configuration Data (BCD) store controls your entire startup sequence, device partitions,
@@ -771,8 +771,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 447
-  views_display: 447 views
+  views_count: 449
+  views_display: 449 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -892,8 +892,8 @@ items:
   description: 'Windows acting weird, freezing, losing sound, or throwing random system
     errors? '
   published_date: '2026-09-18'
-  views_count: 364
-  views_display: 364 views
+  views_count: 365
+  views_display: 365 views
   is_pinned: false
 - title: Fix Slow File Transfer on Windows in 10 Seconds! ⚡📂
   youtube_id: yMCevIqwUP8
@@ -902,8 +902,8 @@ items:
   description: 'Is your Windows PC taking forever to copy large files, move folders,
     or transfer data between drives? '
   published_date: '2026-09-17'
-  views_count: 207
-  views_display: 207 views
+  views_count: 208
+  views_display: 208 views
   is_pinned: false
 - title: Password Protect Any USB Port on Windows! 🔒⚡
   youtube_id: arV4PTVe_mI
