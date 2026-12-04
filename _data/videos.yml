@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 800
-  views_display: 800 views
+  views_count: 802
+  views_display: 802 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 605
-  views_display: 605 views
+  views_count: 611
+  views_display: 611 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -241,8 +241,8 @@ items:
     "We''re sorry, but Excel has run into an error that is preventing it from working
     correctly. Excel will need to be closed as a resul...'
   published_date: '2026-10-08'
-  views_count: 204
-  views_display: 204 views
+  views_count: 205
+  views_display: 205 views
   is_pinned: false
 - title: PC Feeling Slower Lately? Clean This Secret Prefetch Cache! ⚡💻
   youtube_id: 5CiPDK7f-g4
@@ -278,13 +278,13 @@ items:
   is_pinned: false
 - title: Stop Paying for Remote Software! Windows Has It Built-In (MSRA) 💻🔒
   youtube_id: TaZI5lilFww
-  duration: 01:00
+  duration: 00:52
   category: Shorts
   description: 'Stop paying expensive subscriptions for remote desktop software or
     installing sketchy third-party tools like TeamViewer or AnyDesk! '
   published_date: '2026-10-06'
-  views_count: 77
-  views_display: 77 views
+  views_count: 78
+  views_display: 78 views
   is_pinned: false
 - title: Fix "No Sound / Red X" on Windows PC in 5 Seconds! 🔇➡️🔊
   youtube_id: g0_dLBRPzBw
@@ -293,8 +293,8 @@ items:
   description: 'Did your Windows 11 or Windows 10 PC suddenly lose all sound with
     a red ''X'' on the taskbar speaker icon? '
   published_date: '2026-10-06'
-  views_count: 386
-  views_display: 386 views
+  views_count: 389
+  views_display: 389 views
   is_pinned: false
 - title: Fix "Antimalware Service High CPU" in 10 Seconds! 🛑🛡️ (Ep. 100 Special)
   youtube_id: rgzHPR-RW-M
@@ -328,7 +328,7 @@ items:
   is_pinned: false
 - title: How Long Has Your Laptop Been Running? (CPU Up Time Shock!) ⏱️💻
   youtube_id: w4o30-RptwA
-  duration: 01:00
+  duration: 00:46
   category: Shorts
   description: 'How Long Has Your Laptop Been Running? (CPU Up Time Shock!) ⏱️💻 #Shorts'
   published_date: '2026-10-05'
@@ -510,8 +510,8 @@ items:
     your CPU, RAM, Disk, and graphics card without downloading third-party software?
     Here is how to reveal your official Windows pe...
   published_date: '2026-09-30'
-  views_count: 574
-  views_display: 574 views
+  views_count: 575
+  views_display: 575 views
   is_pinned: false
 - title: Check Full PC Specs & Hardware in 10 Seconds! (Secret CMD Trick) ⚡💻
   youtube_id: O-BUqygNst0
@@ -617,8 +617,8 @@ items:
     to open files? Your storage drive might have corrupted file sectors or file system
     errors! Here is how to use Windows' buil...
   published_date: '2026-09-26'
-  views_count: 292
-  views_display: 292 views
+  views_count: 293
+  views_display: 293 views
   is_pinned: false
 - title: Copy Text From Any Image in Windows 11 Instantly! ⚡📄
   youtube_id: IgeZNt7HzD0
@@ -743,7 +743,7 @@ items:
   is_pinned: false
 - title: Instant SSD Speed Boost in Windows 11! ⚡🚀
   youtube_id: 3PI5kqYIb3Q
-  duration: 00:35
+  duration: 00:36
   category: Shorts
   description: Is your Windows 11 PC feeling sluggish? Your SSD might need a quick
     TRIM! Over time, deleted blocks reduce write performance. Windows has a built-in
@@ -771,8 +771,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 449
-  views_display: 449 views
+  views_count: 451
+  views_display: 451 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -892,8 +892,8 @@ items:
   description: 'Windows acting weird, freezing, losing sound, or throwing random system
     errors? '
   published_date: '2026-09-18'
-  views_count: 365
-  views_display: 365 views
+  views_count: 366
+  views_display: 366 views
   is_pinned: false
 - title: Fix Slow File Transfer on Windows in 10 Seconds! ⚡📂
   youtube_id: yMCevIqwUP8
@@ -924,8 +924,8 @@ items:
     endless boot loop, having Windows Recovery Environment (WinRE) enabled can literally
     save your entire operating system! '
   published_date: '2026-09-17'
-  views_count: 239
-  views_display: 239 views
+  views_count: 240
+  views_display: 240 views
   is_pinned: false
 - title: Fix Windows Time Sync Error 0x80070426 in 10 Seconds! ⏰💻
   youtube_id: 1VHwO5lIJ3w
@@ -1230,8 +1230,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 84
-  views_display: 84 views
+  views_count: 85
+  views_display: 85 views
   is_pinned: false
 - title: Windows Built-in Packet Sniffer (No Wireshark Needed!) 📡 | Toan Nguyen IT
     OZ
