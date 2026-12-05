@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 810
-  views_display: 810 views
+  views_count: 811
+  views_display: 811 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 614
-  views_display: 614 views
+  views_count: 621
+  views_display: 621 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 245
-  views_display: 245 views
+  views_count: 247
+  views_display: 247 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 140
-  views_display: 140 views
+  views_count: 141
+  views_display: 141 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -107,7 +107,7 @@ items:
   is_pinned: false
 - title: GPT vs MBR Explained in 50 Seconds! ⚡ Which Should You Choose?
   youtube_id: RB0PvZJBlN0
-  duration: 01:00
+  duration: 00:54
   category: Shorts
   description: Formatting a new SSD or installing Windows and asked to choose between
     MBR and GPT? Here is the exact difference in 50 seconds!
@@ -482,7 +482,7 @@ items:
   is_pinned: false
 - title: Fix Any PC Problem in 2 Minutes! (Secret System Restore Command) ⚡💻
   youtube_id: O8717E3Zy7Q
-  duration: 01:00
+  duration: 00:31
   category: Shorts
   description: Did your PC start crashing, freezing, or glitching after a bad Windows
     update? Don't panic or reinstall Windows! Here is the secret 2-minute time-machine
@@ -510,8 +510,8 @@ items:
     your CPU, RAM, Disk, and graphics card without downloading third-party software?
     Here is how to reveal your official Windows pe...
   published_date: '2026-09-30'
-  views_count: 576
-  views_display: 576 views
+  views_count: 578
+  views_display: 578 views
   is_pinned: false
 - title: Check Full PC Specs & Hardware in 10 Seconds! (Secret CMD Trick) ⚡💻
   youtube_id: O-BUqygNst0
@@ -721,7 +721,7 @@ items:
   is_pinned: false
 - title: Free Up Gigabytes of Junk Files in Windows 11! 🗑️⚡
   youtube_id: KZOEWQPZv3g
-  duration: 01:00
+  duration: 00:36
   category: Shorts
   description: 'Is your C: drive running out of space in Windows 11? Before you download
     risky third-party cleaners, use Windows'' own built-in Disk Cleanup tool to safely
@@ -771,8 +771,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 454
-  views_display: 454 views
+  views_count: 455
+  views_display: 455 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -1076,8 +1076,8 @@ items:
   category: Shorts
   description: Practical IT Support. Real-World Troubleshooting.
   published_date: '2026-09-12'
-  views_count: 153
-  views_display: 153 views
+  views_count: 155
+  views_display: 155 views
   is_pinned: false
 - title: Never Lose PC Drivers Again! 1-Click Backup Trick 💾⚡
   youtube_id: DKT09b_yrVY
