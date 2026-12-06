@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 812
-  views_display: 812 views
+  views_count: 811
+  views_display: 811 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 625
-  views_display: 625 views
+  views_count: 626
+  views_display: 626 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 253
-  views_display: 253 views
+  views_count: 258
+  views_display: 258 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 141
-  views_display: 141 views
+  views_count: 144
+  views_display: 144 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -257,7 +257,7 @@ items:
   is_pinned: false
 - title: Connect Laptop to TV in 2 Seconds! (Secret Win + K Shortcut) 📺⚡
   youtube_id: 8T5CwnJ_eB0
-  duration: 01:00
+  duration: 00:52
   category: Shorts
   description: Stop carrying bulky HDMI cables or buying expensive wireless display
     dongles! You can beam your Windows 11 or Windows 10 laptop straight to any Smart
@@ -381,8 +381,8 @@ items:
     Secured" errors on Windows! 🌐⚡ Windows actually allows you to automate complete
     network diagnostics and stack repairs using a n...
   published_date: '2026-10-03'
-  views_count: 99
-  views_display: 99 views
+  views_count: 100
+  views_display: 100 views
   is_pinned: false
 - title: Secret Windows Tool to Scan & Remove Viruses! 🛡️💻
   youtube_id: vFheKayR2OQ
@@ -611,7 +611,7 @@ items:
   is_pinned: false
 - title: Fix Hard Drive & SSD Errors in Windows 11 in 30 Seconds! ⚡💾
   youtube_id: UUDXiYe-kIM
-  duration: 01:00
+  duration: 00:36
   category: Shorts
   description: Is your Windows 11 computer freezing, showing blue screens, or struggling
     to open files? Your storage drive might have corrupted file sectors or file system
@@ -672,8 +672,8 @@ items:
     before showing results? By default, Windows sets the search indexer service to
     "Delayed Start", causing annoying lag whenever...
   published_date: '2026-09-25'
-  views_count: 71
-  views_display: 71 views
+  views_count: 73
+  views_display: 73 views
   is_pinned: false
 - title: Stop Windows 11 Tracking Your Activity! Turn This Off Now! 🛑💻
   youtube_id: rT4itx8pOzM
@@ -771,8 +771,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 456
-  views_display: 456 views
+  views_count: 457
+  views_display: 457 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -871,8 +871,8 @@ items:
     pages taking forever to resolve?  Here is how to create a 12-tool Automated Network
     Troubleshooter in Windows using a single bat...
   published_date: '2026-09-18'
-  views_count: 100
-  views_display: 100 views
+  views_count: 101
+  views_display: 101 views
   is_pinned: false
 - title: Unlock Secret Windows 11 'God Mode' in 10 Seconds! ⚡📂
   youtube_id: 7nYb26mpEp0
@@ -929,7 +929,7 @@ items:
   is_pinned: false
 - title: Fix Windows Time Sync Error 0x80070426 in 10 Seconds! ⏰💻
   youtube_id: 1VHwO5lIJ3w
-  duration: 00:34
+  duration: 00:35
   category: Shorts
   description: Is your Windows clock showing the wrong time or throwing Error 0x80070426
     when you click Sync Now in Date & Time Settings? That means the Windows Time service
@@ -1013,8 +1013,8 @@ items:
     or a temporary expiring KMS volume key? With one secret command in Windows Terminal
     or CMD, you can reveal your full activation ...
   published_date: '2026-09-14'
-  views_count: 54
-  views_display: 54 views
+  views_count: 55
+  views_display: 55 views
   is_pinned: false
 - title: Secret Built-in Windows Screen Recorder Nobody Knows! 📸🖥️
   youtube_id: kSMvbZMPVQw
@@ -1076,8 +1076,8 @@ items:
   category: Shorts
   description: Practical IT Support. Real-World Troubleshooting.
   published_date: '2026-09-12'
-  views_count: 155
-  views_display: 155 views
+  views_count: 158
+  views_display: 158 views
   is_pinned: false
 - title: Never Lose PC Drivers Again! 1-Click Backup Trick 💾⚡
   youtube_id: DKT09b_yrVY
@@ -1242,8 +1242,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 78
-  views_display: 78 views
+  views_count: 79
+  views_display: 79 views
   is_pinned: false
 - title: Stop Windows 11 Auto-Installing Junk Bloatware! 🚫 | Toan Nguyen IT OZ
   youtube_id: vtGCUUkMOQc
@@ -1429,8 +1429,8 @@ items:
   description: Extract complete memory specs (speed, form factor, manufacturer, empty
     slots) directly from the command line without opening the physical PC chassis.
   published_date: '2026-08-31'
-  views_count: 51
-  views_display: 51 views
+  views_count: 52
+  views_display: 52 views
   is_pinned: false
 - title: 'The Win + X Secret: Instant Access to Windows 11 Admin Tools!'
   youtube_id: HS7dyfRiPhk
