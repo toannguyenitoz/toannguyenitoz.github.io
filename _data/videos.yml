@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 811
-  views_display: 811 views
+  views_count: 812
+  views_display: 812 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 621
-  views_display: 621 views
+  views_count: 625
+  views_display: 625 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 247
-  views_display: 247 views
+  views_count: 253
+  views_display: 253 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -86,7 +86,7 @@ items:
   is_pinned: false
 - title: Can't Delete File "In Use"? ⚡ Windows Secret Unlocker in 10s!
   youtube_id: gh2xyPOtCbQ
-  duration: 01:00
+  duration: 00:55
   category: Shorts
   description: Ever get this annoying error? "The action can't be completed because
     the file is open in another program"!
@@ -149,7 +149,7 @@ items:
   is_pinned: false
 - title: Fix ANY Windows Hardware Glitch with THIS Secret Tool! 🛠️💻
   youtube_id: Ac57a_odnWI
-  duration: 01:00
+  duration: 00:56
   category: Shorts
   description: Is your USB drive disconnecting randomly? Audio crackling? Wi-Fi adapter
     acting up? Before you reinstall Windows or buy new hardware, Microsoft hid a powerful,
@@ -283,8 +283,8 @@ items:
   description: 'Stop paying expensive subscriptions for remote desktop software or
     installing sketchy third-party tools like TeamViewer or AnyDesk! '
   published_date: '2026-10-06'
-  views_count: 79
-  views_display: 79 views
+  views_count: 78
+  views_display: 78 views
   is_pinned: false
 - title: Fix "No Sound / Red X" on Windows PC in 5 Seconds! 🔇➡️🔊
   youtube_id: g0_dLBRPzBw
@@ -304,8 +304,8 @@ items:
     CPU, locking up your system, and making your laptop fan sound like a jet engine?
     🛑🛡️
   published_date: '2026-10-06'
-  views_count: 174
-  views_display: 174 views
+  views_count: 175
+  views_display: 175 views
   is_pinned: false
 - title: Shut Down Laptop in 2 Sec Without a Mouse! (Win + X, U, U) 🛑⚡
   youtube_id: iOuB2AomGWE
@@ -337,7 +337,7 @@ items:
   is_pinned: false
 - title: Cisco Console Cable Explained in 30 Seconds! 🔌⚡ (CCNA Basics)
   youtube_id: AIsq9km2rVk
-  duration: 01:00
+  duration: 00:52
   category: Shorts
   description: 'Cisco Console Cable Explained in 30 Seconds! 🔌⚡ (CCNA Basics) #Shorts'
   published_date: '2026-10-04'
@@ -381,8 +381,8 @@ items:
     Secured" errors on Windows! 🌐⚡ Windows actually allows you to automate complete
     network diagnostics and stack repairs using a n...
   published_date: '2026-10-03'
-  views_count: 98
-  views_display: 98 views
+  views_count: 99
+  views_display: 99 views
   is_pinned: false
 - title: Secret Windows Tool to Scan & Remove Viruses! 🛡️💻
   youtube_id: vFheKayR2OQ
@@ -510,8 +510,8 @@ items:
     your CPU, RAM, Disk, and graphics card without downloading third-party software?
     Here is how to reveal your official Windows pe...
   published_date: '2026-09-30'
-  views_count: 578
-  views_display: 578 views
+  views_count: 579
+  views_display: 579 views
   is_pinned: false
 - title: Check Full PC Specs & Hardware in 10 Seconds! (Secret CMD Trick) ⚡💻
   youtube_id: O-BUqygNst0
@@ -771,12 +771,12 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 455
-  views_display: 455 views
+  views_count: 456
+  views_display: 456 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
-  duration: 00:35
+  duration: 00:36
   category: Shorts
   description: Websites refusing to load, server not found errors, or internet lagging
     on Windows 11 or 10? 🌐❌ Over time, outdated or corrupted DNS cache files slow
@@ -798,7 +798,7 @@ items:
   is_pinned: false
 - title: Fix Missing Photo Thumbnails in Windows 11! 🖼️⚡
   youtube_id: YQFBy3ABpCw
-  duration: 00:35
+  duration: 00:36
   category: Shorts
   description: Can't see photo or video thumbnails in Windows File Explorer? 🖼️❌ Are
     your files only showing blank, generic white icons instead of picture previews?
@@ -935,8 +935,8 @@ items:
     when you click Sync Now in Date & Time Settings? That means the Windows Time service
     (w32time) has stopped running! Here is...
   published_date: '2026-09-16'
-  views_count: 509
-  views_display: 509 views
+  views_count: 511
+  views_display: 511 views
   is_pinned: false
 - title: Create a 15-in-1 Windows Recovery Toolkit in 10 Seconds! 🛠️💻
   youtube_id: CANOV6ofT0s
