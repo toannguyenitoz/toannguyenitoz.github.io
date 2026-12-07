@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 813
-  views_display: 813 views
+  views_count: 815
+  views_display: 815 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 629
-  views_display: 629 views
+  views_count: 635
+  views_display: 635 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 260
-  views_display: 260 views
+  views_count: 262
+  views_display: 262 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 144
-  views_display: 144 views
+  views_count: 163
+  views_display: 163 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -81,8 +81,8 @@ items:
   description: 'Is your Windows 11 or Windows 10 C: Drive stuck in the red, but Disk
     Cleanup deletes nothing?'
   published_date: '2026-10-13'
-  views_count: 70
-  views_display: 70 views
+  views_count: 71
+  views_display: 71 views
   is_pinned: false
 - title: Can't Delete File "In Use"? ⚡ Windows Secret Unlocker in 10s!
   youtube_id: gh2xyPOtCbQ
@@ -171,7 +171,7 @@ items:
   is_pinned: false
 - title: Stop Edge From Stealing Your FPS in 10s! ⚡🎮
   youtube_id: c52lpBLqzmE
-  duration: 01:00
+  duration: 00:51
   category: Shorts
   description: 'Did you know Microsoft Edge is secretly cooking your gaming FPS and
     locking hundreds of megabytes of RAM in the background—even if you NEVER open
@@ -341,8 +341,8 @@ items:
   category: Shorts
   description: 'Cisco Console Cable Explained in 30 Seconds! 🔌⚡ (CCNA Basics) #Shorts'
   published_date: '2026-10-04'
-  views_count: 121
-  views_display: 121 views
+  views_count: 122
+  views_display: 122 views
   is_pinned: false
 - title: Check Exact Wi-Fi Signal Strength in 2 Seconds! (Windows Secret) 📶⚡
   youtube_id: 8nYcQhGEyVc
@@ -536,8 +536,8 @@ items:
     popups directly inside your File Explorer? Here is how to disable them permanently
     in 10 seconds! 🛑📁
   published_date: '2026-09-29'
-  views_count: 370
-  views_display: 370 views
+  views_count: 371
+  views_display: 371 views
   is_pinned: false
 - title: Lock Any Folder So No One Can Peek Inside! (WinRAR Secret) 🔒📁
   youtube_id: NQBp2QuhL1w
@@ -579,8 +579,8 @@ items:
     with error codes? 🛠️⚡ Don't worry—you don't need to reinstall Windows! Simply
     restart the core Windows Update service to cle...
   published_date: '2026-09-28'
-  views_count: 295
-  views_display: 295 views
+  views_count: 297
+  views_display: 297 views
   is_pinned: false
 - title: Did Microsoft Defender Catch Something? Check With This! 🛡️⚡
   youtube_id: 9va-kadr0_w
@@ -600,8 +600,8 @@ items:
   description: 'Can''t type anything into your Windows 11 Search bar or Start menu?
     Don''t restart your computer or reinstall Windows! '
   published_date: '2026-09-27'
-  views_count: 103
-  views_display: 103 views
+  views_count: 104
+  views_display: 104 views
   is_pinned: false
 - title: 'Fix C: Drive Errors in Windows 11 in 30 Seconds! ⚡💾'
   youtube_id: 8WWB7cfWlkY
@@ -621,8 +621,8 @@ items:
     to open files? Your storage drive might have corrupted file sectors or file system
     errors! Here is how to use Windows' buil...
   published_date: '2026-09-26'
-  views_count: 293
-  views_display: 293 views
+  views_count: 296
+  views_display: 296 views
   is_pinned: false
 - title: Copy Text From Any Image in Windows 11 Instantly! ⚡📄
   youtube_id: IgeZNt7HzD0
@@ -648,7 +648,7 @@ items:
   is_pinned: false
 - title: Top 8 Windows Run Commands You Must Use Daily! ⚡🚀
   youtube_id: ngyT-e-SRU4
-  duration: 01:00
+  duration: 00:36
   category: Shorts
   description: Stop wasting time searching through nested settings and endless menus!
     These 8 essential Windows Run shortcuts will supercharge your daily PC workflow
@@ -808,8 +808,8 @@ items:
     your files only showing blank, generic white icons instead of picture previews?
     Don't panic! You don't need third-party apps to...
   published_date: '2026-09-21'
-  views_count: 454
-  views_display: 454 views
+  views_count: 455
+  views_display: 455 views
   is_pinned: false
 - title: Make Windows Boot 10X Faster in 10 Seconds! ⚡🚀
   youtube_id: sSUxsPtwOfQ
@@ -841,8 +841,8 @@ items:
     or memory management errors in Windows 11 or 10? Your RAM memory might have corrupted
     sectors or faulty hardware modules!  Her...
   published_date: '2026-09-20'
-  views_count: 297
-  views_display: 297 views
+  views_count: 298
+  views_display: 298 views
   is_pinned: false
 - title: Update ALL Your PC Apps with Just 1 Secret Windows Command! ⚡💻
   youtube_id: J4nk5f_7CTY
@@ -1157,8 +1157,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 438
-  views_display: 438 views
+  views_count: 439
+  views_display: 439 views
   is_pinned: false
 - title: Do THIS Before Updating Windows! (Life Saver) 🛡️
   youtube_id: cwDLoxniA3I
@@ -1262,7 +1262,7 @@ items:
   is_pinned: false
 - title: Unlock Secret GOD MODE in Windows 11! 🤯⚡
   youtube_id: 38F1KFKKUX8
-  duration: 00:25
+  duration: 00:26
   category: Shorts
   description: It consolidates over 200+ Control Panel tools, administrative utilities,
     and system tweaks into a single master folder on your desktop!
@@ -1370,8 +1370,8 @@ items:
     health checks, SFC repairs, temp purge, drive health, and network diagnostics
     into a single script.
   published_date: '2026-09-07'
-  views_count: 104
-  views_display: 104 views
+  views_count: 106
+  views_display: 106 views
   is_pinned: false
 - title: 4 Secret Windows 11 Features You Must Turn On NOW! 💻🔥
   youtube_id: DnrB8j9iXPk
