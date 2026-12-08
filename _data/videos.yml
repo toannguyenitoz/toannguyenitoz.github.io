@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 815
-  views_display: 815 views
+  views_count: 817
+  views_display: 817 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 635
-  views_display: 635 views
+  views_count: 643
+  views_display: 643 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 262
-  views_display: 262 views
+  views_count: 265
+  views_display: 265 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 163
-  views_display: 163 views
+  views_count: 167
+  views_display: 167 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -346,7 +346,7 @@ items:
   is_pinned: false
 - title: Check Exact Wi-Fi Signal Strength in 2 Seconds! (Windows Secret) 📶⚡
   youtube_id: 8nYcQhGEyVc
-  duration: 01:00
+  duration: 00:46
   category: Shorts
   description: 'Check Exact Wi-Fi Signal Strength in 2 Seconds! (Windows Secret) 📶⚡
     #Shorts'
@@ -430,7 +430,7 @@ items:
   is_pinned: false
 - title: 'Free Up 20GB+ on C: Drive in 30 Seconds! (Secret DISM Cleanup) 🧹💻'
   youtube_id: CKOkWwH-mNo
-  duration: 01:00
+  duration: 00:38
   category: Shorts
   description: Is your C drive running out of space even though you haven't downloaded
     anything? 🛑💻 It's likely hidden Windows update backups inside the WinSxS Component
@@ -530,7 +530,7 @@ items:
   is_pinned: false
 - title: Stop Windows 11 File Explorer Ads! (Secret Sync Setting) 🛑📁
   youtube_id: thCOmz-T-iE
-  duration: 01:00
+  duration: 00:30
   category: Shorts
   description: Did you know Windows 11 sneaks promotional ads and OneDrive upgrade
     popups directly inside your File Explorer? Here is how to disable them permanently
@@ -621,12 +621,12 @@ items:
     to open files? Your storage drive might have corrupted file sectors or file system
     errors! Here is how to use Windows' buil...
   published_date: '2026-09-26'
-  views_count: 296
-  views_display: 296 views
+  views_count: 303
+  views_display: 303 views
   is_pinned: false
 - title: Copy Text From Any Image in Windows 11 Instantly! ⚡📄
   youtube_id: IgeZNt7HzD0
-  duration: 01:00
+  duration: 00:36
   category: Shorts
   description: Ever had to manually retype text from a scanned document, a YouTube
     video screenshot, or a locked PDF? Stop wasting your precious time! Windows 11
@@ -775,8 +775,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 459
-  views_display: 459 views
+  views_count: 463
+  views_display: 463 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -1011,7 +1011,7 @@ items:
   is_pinned: false
 - title: Check Your Windows License Details with This Secret Command! 🔑💻
   youtube_id: 1fUgAO9CAjE
-  duration: 00:34
+  duration: 00:35
   category: Shorts
   description: Is your Windows 10/11 copy activated with a permanent Retail license
     or a temporary expiring KMS volume key? With one secret command in Windows Terminal
