@@ -6,8 +6,8 @@ items:
   description: 'Is your document stuck in the print queue and refusing to delete?
     Stop restarting your PC over and over! '
   published_date: '2026-09-09'
-  views_count: 1289
-  views_display: 1289 views
+  views_count: 1308
+  views_display: 1308 views
   is_pinned: true
 - title: Bypass Windows 11 Microsoft Account Setup! (100% Offline Local Account Hack)
     💻🔓
@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 817
-  views_display: 817 views
+  views_count: 818
+  views_display: 818 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 648
-  views_display: 648 views
+  views_count: 652
+  views_display: 652 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -65,18 +65,18 @@ items:
   is_pinned: false
 - title: Stop Running CHKDSK Like This! ❌ Windows Secret Drive Fix in 10s!
   youtube_id: M6ngG7JKlMo
-  duration: 01:00
+  duration: 00:54
   category: Shorts
   description: 'Stop running CHKDSK like this! Millions of Windows users follow tutorials
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 167
-  views_display: 167 views
+  views_count: 169
+  views_display: 169 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
-  duration: 01:00
+  duration: 00:56
   category: Shorts
   description: 'Is your Windows 11 or Windows 10 C: Drive stuck in the red, but Disk
     Cleanup deletes nothing?'
@@ -139,7 +139,7 @@ items:
   is_pinned: false
 - title: Turn OFF Background Apps in Windows! (Instant 25% Laptop Battery Boost) ⚡
   youtube_id: bBUUxKcB0Zg
-  duration: 01:00
+  duration: 00:51
   category: Shorts
   description: Is your laptop feeling sluggish, running hot, or running out of battery
     way too fast? 💻🔥
@@ -182,7 +182,7 @@ items:
   is_pinned: false
 - title: Copy on Phone, Paste on PC in 1 Sec! ⚡📱💻
   youtube_id: 9C2UjwafK0M
-  duration: 01:00
+  duration: 00:55
   category: Shorts
   description: 'Did you know you can copy ANY text, link, code snippet, or password
     on your Android phone or iPhone and paste it directly onto your Windows PC in
@@ -214,7 +214,7 @@ items:
   is_pinned: false
 - title: Unlock Secret Built-in Super Administrator in Windows 11! ⚡🔑
   youtube_id: tB_DhKQox4E
-  duration: 01:00
+  duration: 00:57
   category: Shorts
   description: Did you know Windows 11 has a secret built-in Super Administrator account
     hidden and disabled by default? If you ever get locked out of your PC, lose admin
@@ -288,17 +288,17 @@ items:
   is_pinned: false
 - title: Fix "No Sound / Red X" on Windows PC in 5 Seconds! 🔇➡️🔊
   youtube_id: g0_dLBRPzBw
-  duration: 01:00
+  duration: 00:54
   category: Shorts
   description: 'Did your Windows 11 or Windows 10 PC suddenly lose all sound with
     a red ''X'' on the taskbar speaker icon? '
   published_date: '2026-10-06'
-  views_count: 389
-  views_display: 389 views
+  views_count: 390
+  views_display: 390 views
   is_pinned: false
 - title: Fix "Antimalware Service High CPU" in 10 Seconds! 🛑🛡️ (Ep. 100 Special)
   youtube_id: rgzHPR-RW-M
-  duration: 01:00
+  duration: 00:49
   category: Shorts
   description: Is Antimalware Service Executable (MsMpEng.exe) eating 100% of your
     CPU, locking up your system, and making your laptop fan sound like a jet engine?
@@ -408,7 +408,7 @@ items:
   is_pinned: false
 - title: Windows Secret Built-in Anti-Ransomware Shield! 🛡️💻
   youtube_id: kpXPZfva1DM
-  duration: 01:00
+  duration: 00:38
   category: Shorts
   description: Did you know Windows includes a powerful enterprise-grade anti-ransomware
     shield that completely prevents malware from encrypting your personal files? 🛡️💻
@@ -425,8 +425,8 @@ items:
     🛑💻 Microsoft actually built in a hidden 400 millisecond delay by default! Here
     is the native registry tweak to eliminate tha...
   published_date: '2026-10-02'
-  views_count: 207
-  views_display: 207 views
+  views_count: 208
+  views_display: 208 views
   is_pinned: false
 - title: 'Free Up 20GB+ on C: Drive in 30 Seconds! (Secret DISM Cleanup) 🧹💻'
   youtube_id: CKOkWwH-mNo
@@ -464,7 +464,7 @@ items:
   is_pinned: false
 - title: Get 1 Billion Free Tokens on Muse AI 🤯🔥
   youtube_id: PQD3ammOMFo
-  duration: 01:00
+  duration: 00:25
   category: Shorts
   description: 'Get 1 Billion Free Tokens on Muse AI 🤯🔥  Redeem invite code: QVFOTA  Steps:
     1️⃣ Go to Settings 2️⃣ Click Redeem Invite Code 3️⃣ Enter code: QVFOTA 4️⃣ Hit
@@ -514,8 +514,8 @@ items:
     your CPU, RAM, Disk, and graphics card without downloading third-party software?
     Here is how to reveal your official Windows pe...
   published_date: '2026-09-30'
-  views_count: 580
-  views_display: 580 views
+  views_count: 582
+  views_display: 582 views
   is_pinned: false
 - title: Check Full PC Specs & Hardware in 10 Seconds! (Secret CMD Trick) ⚡💻
   youtube_id: O-BUqygNst0
@@ -547,8 +547,8 @@ items:
     what files are inside? Here is the secret encryption setting most people miss!
     🔒👁️
   published_date: '2026-09-29'
-  views_count: 128
-  views_display: 128 views
+  views_count: 129
+  views_display: 129 views
   is_pinned: false
 - title: Stop Clicking 3 Times to Shut Down! (Do This Instead) ⚡💻
   youtube_id: 2xrg9forcVU
@@ -573,7 +573,7 @@ items:
   is_pinned: false
 - title: Windows Update Stuck Downloading? Try This Quick Fix! ⚡🛠️
   youtube_id: 0VgSdnNovoA
-  duration: 01:00
+  duration: 00:30
   category: Shorts
   description: Is your Windows Update stuck at 0%, freezing during download, or failing
     with error codes? 🛠️⚡ Don't worry—you don't need to reinstall Windows! Simply
@@ -621,8 +621,8 @@ items:
     to open files? Your storage drive might have corrupted file sectors or file system
     errors! Here is how to use Windows' buil...
   published_date: '2026-09-26'
-  views_count: 303
-  views_display: 303 views
+  views_count: 304
+  views_display: 304 views
   is_pinned: false
 - title: Copy Text From Any Image in Windows 11 Instantly! ⚡📄
   youtube_id: IgeZNt7HzD0
@@ -665,12 +665,12 @@ items:
     from micro-stutters and input lag in Windows 11? Unlock full GPU capabilities
     with Hardware-Accelerated GPU Scheduling (HAGS)! '
   published_date: '2026-09-25'
-  views_count: 304
-  views_display: 304 views
+  views_count: 306
+  views_display: 306 views
   is_pinned: false
 - title: Speed Up Windows 11 Search Instantly! Secret Registry Hack! ⚡🔍
   youtube_id: R5OVkk6Sxjk
-  duration: 00:35
+  duration: 00:36
   category: Shorts
   description: Is your Windows 11 search bar slow to respond or taking several seconds
     before showing results? By default, Windows sets the search indexer service to
@@ -769,14 +769,14 @@ items:
   is_pinned: false
 - title: Fix Yellow Warning Drivers in 5 Seconds! ⚠️🛠️
   youtube_id: lJaeccqeQIg
-  duration: 00:35
+  duration: 00:36
   category: Shorts
   description: See a mysterious yellow exclamation mark or warning triangle next to
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 463
-  views_display: 463 views
+  views_count: 464
+  views_display: 464 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -939,8 +939,8 @@ items:
     when you click Sync Now in Date & Time Settings? That means the Windows Time service
     (w32time) has stopped running! Here is...
   published_date: '2026-09-16'
-  views_count: 511
-  views_display: 511 views
+  views_count: 512
+  views_display: 512 views
   is_pinned: false
 - title: Create a 15-in-1 Windows Recovery Toolkit in 10 Seconds! 🛠️💻
   youtube_id: CANOV6ofT0s
@@ -1039,8 +1039,8 @@ items:
     from your iPhone or Android phone from anywhere in the world for free? In this
     quick guide, Kangaroo Jace & Pip Koala show you how...
   published_date: '2026-09-14'
-  views_count: 228
-  views_display: 228 views
+  views_count: 229
+  views_display: 229 views
   is_pinned: false
 - title: Secret Windows Virus Scanner Nobody Tells You About! 🛡️💻
   youtube_id: xDhGMHqtiuU
@@ -1065,7 +1065,7 @@ items:
   is_pinned: false
 - title: Is Your Windows License Real or Expiring? Check Now! 🔑🖥️
   youtube_id: hfP8iREoQ9Y
-  duration: 00:36
+  duration: 00:37
   category: Shorts
   description: Bought a second-hand laptop or got Windows installed at a repair shop?
     Check whether your Windows license is genuine and permanent, or if it will suddenly
