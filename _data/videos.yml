@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 828
-  views_display: 828 views
+  views_count: 830
+  views_display: 830 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 669
-  views_display: 669 views
+  views_count: 675
+  views_display: 675 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 181
-  views_display: 181 views
+  views_count: 182
+  views_display: 182 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -166,8 +166,8 @@ items:
     called Windows Sandbox? You can safely test suspicious files, run unknown software,
     and open virus links with ZERO risk to you...
   published_date: '2026-10-10'
-  views_count: 43
-  views_display: 43 views
+  views_count: 45
+  views_display: 45 views
   is_pinned: false
 - title: Stop Edge From Stealing Your FPS in 10s! ⚡🎮
   youtube_id: c52lpBLqzmE
@@ -375,7 +375,7 @@ items:
   is_pinned: false
 - title: Secret Windows Network Toolkit to Fix Any Internet Issue! 🌐⚡
   youtube_id: yuAf87VRdUc
-  duration: 01:00
+  duration: 00:43
   category: Shorts
   description: Stop struggling with slow Wi-Fi, random disconnects, or "No Internet,
     Secured" errors on Windows! 🌐⚡ Windows actually allows you to automate complete
@@ -600,8 +600,8 @@ items:
   description: 'Can''t type anything into your Windows 11 Search bar or Start menu?
     Don''t restart your computer or reinstall Windows! '
   published_date: '2026-09-27'
-  views_count: 104
-  views_display: 104 views
+  views_count: 105
+  views_display: 105 views
   is_pinned: false
 - title: 'Fix C: Drive Errors in Windows 11 in 30 Seconds! ⚡💾'
   youtube_id: 8WWB7cfWlkY
@@ -1157,8 +1157,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 441
-  views_display: 441 views
+  views_count: 444
+  views_display: 444 views
   is_pinned: false
 - title: Do THIS Before Updating Windows! (Life Saver) 🛡️
   youtube_id: cwDLoxniA3I
@@ -1246,8 +1246,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 82
-  views_display: 82 views
+  views_count: 83
+  views_display: 83 views
   is_pinned: false
 - title: Stop Windows 11 Auto-Installing Junk Bloatware! 🚫 | Toan Nguyen IT OZ
   youtube_id: vtGCUUkMOQc
