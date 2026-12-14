@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 836
-  views_display: 836 views
+  views_count: 837
+  views_display: 837 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 687
-  views_display: 687 views
+  views_count: 694
+  views_display: 694 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 186
-  views_display: 186 views
+  views_count: 188
+  views_display: 188 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -81,8 +81,8 @@ items:
   description: 'Is your Windows 11 or Windows 10 C: Drive stuck in the red, but Disk
     Cleanup deletes nothing?'
   published_date: '2026-10-13'
-  views_count: 71
-  views_display: 71 views
+  views_count: 73
+  views_display: 73 views
   is_pinned: false
 - title: Can't Delete File "In Use"? ⚡ Windows Secret Unlocker in 10s!
   youtube_id: gh2xyPOtCbQ
@@ -241,8 +241,8 @@ items:
     "We''re sorry, but Excel has run into an error that is preventing it from working
     correctly. Excel will need to be closed as a resul...'
   published_date: '2026-10-08'
-  views_count: 212
-  views_display: 212 views
+  views_count: 214
+  views_display: 214 views
   is_pinned: false
 - title: PC Feeling Slower Lately? Clean This Secret Prefetch Cache! ⚡💻
   youtube_id: 5CiPDK7f-g4
@@ -283,8 +283,8 @@ items:
   description: 'Stop paying expensive subscriptions for remote desktop software or
     installing sketchy third-party tools like TeamViewer or AnyDesk! '
   published_date: '2026-10-06'
-  views_count: 79
-  views_display: 79 views
+  views_count: 80
+  views_display: 80 views
   is_pinned: false
 - title: Fix "No Sound / Red X" on Windows PC in 5 Seconds! 🔇➡️🔊
   youtube_id: g0_dLBRPzBw
@@ -419,7 +419,7 @@ items:
   is_pinned: false
 - title: Stop Slow Windows Menus in 30 Seconds! (Instant Speed Boost) ⚡💻
   youtube_id: UB_r1D8pSPg
-  duration: 01:00
+  duration: 00:38
   category: Shorts
   description: Is your Windows context menu lagging or taking forever to open submenus?
     🛑💻 Microsoft actually built in a hidden 400 millisecond delay by default! Here
@@ -448,8 +448,8 @@ items:
     Windows PC? ⚡💻 Here is the truth every PC user needs to know before touching this
     viral Windows setting!
   published_date: '2026-10-01'
-  views_count: 209
-  views_display: 209 views
+  views_count: 210
+  views_display: 210 views
   is_pinned: false
 - title: Windows 11 Secret Built-in Security Tool! (Sysmon) 🛡️💻
   youtube_id: 4pvBQ2OWH54
@@ -775,8 +775,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 468
-  views_display: 468 views
+  views_count: 469
+  views_display: 469 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -852,8 +852,8 @@ items:
     Windows 11 has a secret built-in package manager (winget) that updates all your
     installed applications automatically with...
   published_date: '2026-09-19'
-  views_count: 109
-  views_display: 109 views
+  views_count: 110
+  views_display: 110 views
   is_pinned: false
 - title: Purge Gigabytes of Windows Junk Files with 1 Secret CMD Command! 🧹⚡
   youtube_id: ARNGuhkcXY8
@@ -1223,8 +1223,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 162
-  views_display: 162 views
+  views_count: 163
+  views_display: 163 views
   is_pinned: false
 - title: Monitor CPU & RAM Live on Your Desktop! 📊 | Toan Nguyen IT OZ
   youtube_id: iAyGWrAkax0
