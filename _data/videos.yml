@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 837
-  views_display: 837 views
+  views_count: 840
+  views_display: 840 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 694
-  views_display: 694 views
+  views_count: 697
+  views_display: 697 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 274
-  views_display: 274 views
+  views_count: 275
+  views_display: 275 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 188
-  views_display: 188 views
+  views_count: 189
+  views_display: 189 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -241,8 +241,8 @@ items:
     "We''re sorry, but Excel has run into an error that is preventing it from working
     correctly. Excel will need to be closed as a resul...'
   published_date: '2026-10-08'
-  views_count: 214
-  views_display: 214 views
+  views_count: 216
+  views_display: 216 views
   is_pinned: false
 - title: PC Feeling Slower Lately? Clean This Secret Prefetch Cache! ⚡💻
   youtube_id: 5CiPDK7f-g4
@@ -293,8 +293,8 @@ items:
   description: 'Did your Windows 11 or Windows 10 PC suddenly lose all sound with
     a red ''X'' on the taskbar speaker icon? '
   published_date: '2026-10-06'
-  views_count: 397
-  views_display: 397 views
+  views_count: 398
+  views_display: 398 views
   is_pinned: false
 - title: Fix "Antimalware Service High CPU" in 10 Seconds! 🛑🛡️ (Ep. 100 Special)
   youtube_id: rgzHPR-RW-M
@@ -459,8 +459,8 @@ items:
     tool that logs every process, driver, and network connection on your PC? Here
     is how to turn on Sysmon without downloading any...
   published_date: '2026-10-01'
-  views_count: 149
-  views_display: 149 views
+  views_count: 150
+  views_display: 150 views
   is_pinned: false
 - title: Get 1 Billion Free Tokens on Muse AI 🤯🔥
   youtube_id: PQD3ammOMFo
@@ -497,7 +497,7 @@ items:
   is_pinned: false
 - title: Control All Laptop Settings in 1 Click! (Secret Windows Shortcut) ⚡💻
   youtube_id: 6MTbZhSrYRs
-  duration: 01:00
+  duration: 00:31
   category: Shorts
   description: Tired of digging through Windows Settings just to adjust brightness,
     change volume, or switch power plans? Here is the secret 1-click shortcut every
@@ -621,8 +621,8 @@ items:
     to open files? Your storage drive might have corrupted file sectors or file system
     errors! Here is how to use Windows' buil...
   published_date: '2026-09-26'
-  views_count: 304
-  views_display: 304 views
+  views_count: 305
+  views_display: 305 views
   is_pinned: false
 - title: Copy Text From Any Image in Windows 11 Instantly! ⚡📄
   youtube_id: IgeZNt7HzD0
@@ -896,8 +896,8 @@ items:
   description: 'Windows acting weird, freezing, losing sound, or throwing random system
     errors? '
   published_date: '2026-09-18'
-  views_count: 370
-  views_display: 370 views
+  views_count: 371
+  views_display: 371 views
   is_pinned: false
 - title: Fix Slow File Transfer on Windows in 10 Seconds! ⚡📂
   youtube_id: yMCevIqwUP8
@@ -1411,8 +1411,8 @@ items:
     sysadmins to instantly access Computer Management, Device Manager, Registry, and
     Network Adapters.
   published_date: '2026-09-02'
-  views_count: 44
-  views_display: 44 views
+  views_count: 45
+  views_display: 45 views
   is_pinned: false
 - title: Access Remote Files Silently Without Remote Desktop! Windows Admin Shares
     (C$) Guide
