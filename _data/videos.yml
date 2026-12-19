@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 848
-  views_display: 848 views
+  views_count: 849
+  views_display: 849 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 714
-  views_display: 714 views
+  views_count: 720
+  views_display: 720 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -40,8 +40,8 @@ items:
     TV / Google TV apps — two easy ways: with a Downloader code, or with the APK file.
     No ads, no accounts, and the apps update them...'
   published_date: '2026-11-11'
-  views_count: 279
-  views_display: 279 views
+  views_count: 280
+  views_display: 280 views
   is_pinned: false
 - title: How Neural Networks Actually Learn (in 2 Minutes)
   youtube_id: SwdxJzlWzeI
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 190
-  views_display: 190 views
+  views_count: 191
+  views_display: 191 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -252,8 +252,8 @@ items:
     your everyday apps? Over months of use, your system cache clogs up with thousands
     of stale, obsolete files from uninstalled sof...
   published_date: '2026-10-07'
-  views_count: 60
-  views_display: 60 views
+  views_count: 61
+  views_display: 61 views
   is_pinned: false
 - title: Connect Laptop to TV in 2 Seconds! (Secret Win + K Shortcut) 📺⚡
   youtube_id: 8T5CwnJ_eB0
@@ -293,8 +293,8 @@ items:
   description: 'Did your Windows 11 or Windows 10 PC suddenly lose all sound with
     a red ''X'' on the taskbar speaker icon? '
   published_date: '2026-10-06'
-  views_count: 398
-  views_display: 398 views
+  views_count: 401
+  views_display: 401 views
   is_pinned: false
 - title: Fix "Antimalware Service High CPU" in 10 Seconds! 🛑🛡️ (Ep. 100 Special)
   youtube_id: rgzHPR-RW-M
@@ -341,8 +341,8 @@ items:
   category: Shorts
   description: 'Cisco Console Cable Explained in 30 Seconds! 🔌⚡ (CCNA Basics) #Shorts'
   published_date: '2026-10-04'
-  views_count: 122
-  views_display: 122 views
+  views_count: 124
+  views_display: 124 views
   is_pinned: false
 - title: Check Exact Wi-Fi Signal Strength in 2 Seconds! (Windows Secret) 📶⚡
   youtube_id: 8nYcQhGEyVc
@@ -514,8 +514,8 @@ items:
     your CPU, RAM, Disk, and graphics card without downloading third-party software?
     Here is how to reveal your official Windows pe...
   published_date: '2026-09-30'
-  views_count: 589
-  views_display: 589 views
+  views_count: 598
+  views_display: 598 views
   is_pinned: false
 - title: Check Full PC Specs & Hardware in 10 Seconds! (Secret CMD Trick) ⚡💻
   youtube_id: O-BUqygNst0
@@ -600,8 +600,8 @@ items:
   description: 'Can''t type anything into your Windows 11 Search bar or Start menu?
     Don''t restart your computer or reinstall Windows! '
   published_date: '2026-09-27'
-  views_count: 105
-  views_display: 105 views
+  views_count: 110
+  views_display: 110 views
   is_pinned: false
 - title: 'Fix C: Drive Errors in Windows 11 in 30 Seconds! ⚡💾'
   youtube_id: 8WWB7cfWlkY
@@ -725,7 +725,7 @@ items:
   is_pinned: false
 - title: Free Up Gigabytes of Junk Files in Windows 11! 🗑️⚡
   youtube_id: KZOEWQPZv3g
-  duration: 00:35
+  duration: 00:36
   category: Shorts
   description: 'Is your C: drive running out of space in Windows 11? Before you download
     risky third-party cleaners, use Windows'' own built-in Disk Cleanup tool to safely
@@ -775,8 +775,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 481
-  views_display: 481 views
+  views_count: 483
+  views_display: 483 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -896,8 +896,8 @@ items:
   description: 'Windows acting weird, freezing, losing sound, or throwing random system
     errors? '
   published_date: '2026-09-18'
-  views_count: 371
-  views_display: 371 views
+  views_count: 372
+  views_display: 372 views
   is_pinned: false
 - title: Fix Slow File Transfer on Windows in 10 Seconds! ⚡📂
   youtube_id: yMCevIqwUP8
@@ -939,8 +939,8 @@ items:
     when you click Sync Now in Date & Time Settings? That means the Windows Time service
     (w32time) has stopped running! Here is...
   published_date: '2026-09-16'
-  views_count: 520
-  views_display: 520 views
+  views_count: 521
+  views_display: 521 views
   is_pinned: false
 - title: Create a 15-in-1 Windows Recovery Toolkit in 10 Seconds! 🛠️💻
   youtube_id: CANOV6ofT0s
@@ -950,8 +950,8 @@ items:
     Here is how to create your own all-in-one Windows Recovery Toolkit batch file
     (.bat) directly on your desktop. With a single...
   published_date: '2026-09-16'
-  views_count: 37
-  views_display: 37 views
+  views_count: 38
+  views_display: 38 views
   is_pinned: false
 - title: Secret Windows Drivers You Didn't Know Existed! 🛠️💻
   youtube_id: l3eD5vMIzC0
@@ -961,8 +961,8 @@ items:
     quietly hides critical hardware drivers, chipset patches, and firmware updates
     under Optional Updates. Here is how to find and...
   published_date: '2026-09-16'
-  views_count: 231
-  views_display: 231 views
+  views_count: 232
+  views_display: 232 views
   is_pinned: false
 - title: Fix Slow Internet in 5 Seconds with This Secret Command! 🚀🌐
   youtube_id: 2lAb5mD6tZA
@@ -1051,8 +1051,8 @@ items:
     prevalent malware — it is not a full antivirus and cannot reliably find rootkits.
     For full protection, run a full scan with Microsoft Defender Antivirus.
   published_date: '2026-09-13'
-  views_count: 514
-  views_display: 514 views
+  views_count: 515
+  views_display: 515 views
   is_pinned: false
 - title: Why Your PC Never Really Turns Off! (And How to Fix It) ⚡🛑
   youtube_id: meX4UKgM24M
@@ -1071,8 +1071,8 @@ items:
     Check whether your Windows license is genuine and permanent, or if it will suddenly
     expire in a few months!
   published_date: '2026-09-13'
-  views_count: 70
-  views_display: 70 views
+  views_count: 71
+  views_display: 71 views
   is_pinned: false
 - title: final shorts 40 create windows recovery toolkit bat
   youtube_id: 1xdaaTnKhHg
@@ -1124,8 +1124,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-11'
-  views_count: 207
-  views_display: 207 views
+  views_count: 208
+  views_display: 208 views
   is_pinned: false
 - title: 1-Click Script Cleans 20GB of Windows Junk!
   youtube_id: P_heOFPpEbI
