@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 721
-  views_display: 721 views
+  views_count: 723
+  views_display: 723 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -263,8 +263,8 @@ items:
     dongles! You can beam your Windows 11 or Windows 10 laptop straight to any Smart
     TV or monitor in literally two seconds!
   published_date: '2026-10-07'
-  views_count: 205
-  views_display: 205 views
+  views_count: 206
+  views_display: 206 views
   is_pinned: false
 - title: Check Every Driver Installed on PC in 5 Seconds! (DISM Secret) 🖥️⚡
   youtube_id: 1M6dI3kNQig
@@ -939,8 +939,8 @@ items:
     when you click Sync Now in Date & Time Settings? That means the Windows Time service
     (w32time) has stopped running! Here is...
   published_date: '2026-09-16'
-  views_count: 521
-  views_display: 521 views
+  views_count: 523
+  views_display: 523 views
   is_pinned: false
 - title: Create a 15-in-1 Windows Recovery Toolkit in 10 Seconds! 🛠️💻
   youtube_id: CANOV6ofT0s
@@ -1234,8 +1234,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 85
-  views_display: 85 views
+  views_count: 86
+  views_display: 86 views
   is_pinned: false
 - title: Windows Built-in Packet Sniffer (No Wireshark Needed!) 📡 | Toan Nguyen IT
     OZ
@@ -1423,8 +1423,8 @@ items:
     ADMIN$) over SMB to inspect event logs, retrieve files, and deploy scripts without
     disrupting active users.
   published_date: '2026-09-01'
-  views_count: 29
-  views_display: 29 views
+  views_count: 30
+  views_display: 30 views
   is_pinned: false
 - title: How to Check Your RAM Before Upgrading (PowerShell Guide)
   youtube_id: OP0EuItOREc
