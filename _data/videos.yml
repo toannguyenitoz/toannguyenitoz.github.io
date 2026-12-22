@@ -18,8 +18,8 @@ items:
     account during setup? 🛑💻 Here is the secret built-in accessibility loophole that
     lets you create a 100% offline local user accoun...
   published_date: '2026-10-01'
-  views_count: 853
-  views_display: 853 views
+  views_count: 854
+  views_display: 854 views
   is_pinned: true
 - title: Delete Stubborn & Corrupted Windows Drivers Permanently with CMD! 🛠️⚡
   youtube_id: CCWyKtMqV-k
@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 728
-  views_display: 728 views
+  views_count: 736
+  views_display: 736 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 191
-  views_display: 191 views
+  views_count: 194
+  views_display: 194 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -166,8 +166,8 @@ items:
     called Windows Sandbox? You can safely test suspicious files, run unknown software,
     and open virus links with ZERO risk to you...
   published_date: '2026-10-10'
-  views_count: 45
-  views_display: 45 views
+  views_count: 47
+  views_display: 47 views
   is_pinned: false
 - title: Stop Edge From Stealing Your FPS in 10s! ⚡🎮
   youtube_id: c52lpBLqzmE
@@ -547,8 +547,8 @@ items:
     what files are inside? Here is the secret encryption setting most people miss!
     🔒👁️
   published_date: '2026-09-29'
-  views_count: 131
-  views_display: 131 views
+  views_count: 132
+  views_display: 132 views
   is_pinned: false
 - title: Stop Clicking 3 Times to Shut Down! (Do This Instead) ⚡💻
   youtube_id: 2xrg9forcVU
@@ -775,8 +775,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 484
-  views_display: 484 views
+  views_count: 486
+  views_display: 486 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -852,8 +852,8 @@ items:
     Windows 11 has a secret built-in package manager (winget) that updates all your
     installed applications automatically with...
   published_date: '2026-09-19'
-  views_count: 110
-  views_display: 110 views
+  views_count: 111
+  views_display: 111 views
   is_pinned: false
 - title: Purge Gigabytes of Windows Junk Files with 1 Secret CMD Command! 🧹⚡
   youtube_id: ARNGuhkcXY8
@@ -1234,8 +1234,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 86
-  views_display: 86 views
+  views_count: 87
+  views_display: 87 views
   is_pinned: false
 - title: Windows Built-in Packet Sniffer (No Wireshark Needed!) 📡 | Toan Nguyen IT
     OZ
