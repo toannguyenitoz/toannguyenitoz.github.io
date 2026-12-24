@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 757
-  views_display: 757 views
+  views_count: 761
+  views_display: 761 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 195
-  views_display: 195 views
+  views_count: 196
+  views_display: 196 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -332,8 +332,8 @@ items:
   category: Shorts
   description: 'How Long Has Your Laptop Been Running? (CPU Up Time Shock!) ⏱️💻 #Shorts'
   published_date: '2026-10-05'
-  views_count: 94
-  views_display: 94 views
+  views_count: 95
+  views_display: 95 views
   is_pinned: false
 - title: Cisco Console Cable Explained in 30 Seconds! 🔌⚡ (CCNA Basics)
   youtube_id: AIsq9km2rVk
@@ -341,8 +341,8 @@ items:
   category: Shorts
   description: 'Cisco Console Cable Explained in 30 Seconds! 🔌⚡ (CCNA Basics) #Shorts'
   published_date: '2026-10-04'
-  views_count: 124
-  views_display: 124 views
+  views_count: 126
+  views_display: 126 views
   is_pinned: false
 - title: Check Exact Wi-Fi Signal Strength in 2 Seconds! (Windows Secret) 📶⚡
   youtube_id: 8nYcQhGEyVc
@@ -775,8 +775,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 491
-  views_display: 491 views
+  views_count: 492
+  views_display: 492 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -939,8 +939,8 @@ items:
     when you click Sync Now in Date & Time Settings? That means the Windows Time service
     (w32time) has stopped running! Here is...
   published_date: '2026-09-16'
-  views_count: 523
-  views_display: 523 views
+  views_count: 524
+  views_display: 524 views
   is_pinned: false
 - title: Create a 15-in-1 Windows Recovery Toolkit in 10 Seconds! 🛠️💻
   youtube_id: CANOV6ofT0s
@@ -1433,8 +1433,8 @@ items:
   description: Extract complete memory specs (speed, form factor, manufacturer, empty
     slots) directly from the command line without opening the physical PC chassis.
   published_date: '2026-08-31'
-  views_count: 57
-  views_display: 57 views
+  views_count: 58
+  views_display: 58 views
   is_pinned: false
 - title: 'The Win + X Secret: Instant Access to Windows 11 Admin Tools!'
   youtube_id: HS7dyfRiPhk
