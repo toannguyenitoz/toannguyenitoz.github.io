@@ -29,8 +29,8 @@ items:
     driver causing Blue Screens (BSOD)? Here is how to use Windows built-in PnP Utility
     (pnputil) in Command Prompt to permane...
   published_date: '2026-09-19'
-  views_count: 767
-  views_display: 767 views
+  views_count: 776
+  views_display: 776 views
   is_pinned: true
 - title: How to Install Free Android TV Apps with Downloader Codes (Step by Step)
   youtube_id: H9OvSIPBB8c
@@ -71,8 +71,8 @@ items:
     telling them to open Command Prompt and type "chkdsk C:". But if you look closely
     at your terminal, Windows warns: "Running...'
   published_date: '2026-10-13'
-  views_count: 196
-  views_display: 196 views
+  views_count: 200
+  views_display: 200 views
   is_pinned: false
 - title: 'Can''t Free Up C: Drive? ⚡ Recover 20GB+ Hidden Shadow Storage in 10s!'
   youtube_id: hFBoa82L0VM
@@ -283,8 +283,8 @@ items:
   description: 'Stop paying expensive subscriptions for remote desktop software or
     installing sketchy third-party tools like TeamViewer or AnyDesk! '
   published_date: '2026-10-06'
-  views_count: 85
-  views_display: 85 views
+  views_count: 86
+  views_display: 86 views
   is_pinned: false
 - title: Fix "No Sound / Red X" on Windows PC in 5 Seconds! 🔇➡️🔊
   youtube_id: g0_dLBRPzBw
@@ -448,8 +448,8 @@ items:
     Windows PC? ⚡💻 Here is the truth every PC user needs to know before touching this
     viral Windows setting!
   published_date: '2026-10-01'
-  views_count: 212
-  views_display: 212 views
+  views_count: 214
+  views_display: 214 views
   is_pinned: false
 - title: Windows 11 Secret Built-in Security Tool! (Sysmon) 🛡️💻
   youtube_id: 4pvBQ2OWH54
@@ -459,8 +459,8 @@ items:
     tool that logs every process, driver, and network connection on your PC? Here
     is how to turn on Sysmon without downloading any...
   published_date: '2026-10-01'
-  views_count: 150
-  views_display: 150 views
+  views_count: 153
+  views_display: 153 views
   is_pinned: false
 - title: Get 1 Billion Free Tokens on Muse AI 🤯🔥
   youtube_id: PQD3ammOMFo
@@ -514,8 +514,8 @@ items:
     your CPU, RAM, Disk, and graphics card without downloading third-party software?
     Here is how to reveal your official Windows pe...
   published_date: '2026-09-30'
-  views_count: 606
-  views_display: 606 views
+  views_count: 607
+  views_display: 607 views
   is_pinned: false
 - title: Check Full PC Specs & Hardware in 10 Seconds! (Secret CMD Trick) ⚡💻
   youtube_id: O-BUqygNst0
@@ -568,8 +568,8 @@ items:
     that they stay completely invisible even after enabling "Show hidden files" in
     File Explorer? 👁️🔒 '
   published_date: '2026-09-28'
-  views_count: 103
-  views_display: 103 views
+  views_count: 104
+  views_display: 104 views
   is_pinned: false
 - title: Windows Update Stuck Downloading? Try This Quick Fix! ⚡🛠️
   youtube_id: 0VgSdnNovoA
@@ -720,8 +720,8 @@ items:
     might not be utilizing all available processor threads during boot and heavy multitasking!
     Here is how to unlock all CPU cores i...
   published_date: '2026-09-23'
-  views_count: 179
-  views_display: 179 views
+  views_count: 180
+  views_display: 180 views
   is_pinned: false
 - title: Free Up Gigabytes of Junk Files in Windows 11! 🗑️⚡
   youtube_id: KZOEWQPZv3g
@@ -775,8 +775,8 @@ items:
     your device in Windows Device Manager? ⚠️❌ That warning means Windows has disabled
     the hardware due to driver corruption, missin...
   published_date: '2026-09-22'
-  views_count: 492
-  views_display: 492 views
+  views_count: 496
+  views_display: 496 views
   is_pinned: false
 - title: Fix Slow Internet & Load Websites Fast! 🌐⚡
   youtube_id: uoNOLUA69u0
@@ -1124,8 +1124,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-11'
-  views_count: 208
-  views_display: 208 views
+  views_count: 209
+  views_display: 209 views
   is_pinned: false
 - title: 1-Click Script Cleans 20GB of Windows Junk!
   youtube_id: P_heOFPpEbI
@@ -1246,8 +1246,8 @@ items:
     with Toan — your practical guide to Windows, Microsoft 365, Active Directory,
     Intune, PowerShell, Networking \u0026 SysAdmin...
   published_date: '2026-09-10'
-  views_count: 83
-  views_display: 83 views
+  views_count: 85
+  views_display: 85 views
   is_pinned: false
 - title: Stop Windows 11 Auto-Installing Junk Bloatware! 🚫 | Toan Nguyen IT OZ
   youtube_id: vtGCUUkMOQc
@@ -1433,8 +1433,8 @@ items:
   description: Extract complete memory specs (speed, form factor, manufacturer, empty
     slots) directly from the command line without opening the physical PC chassis.
   published_date: '2026-08-31'
-  views_count: 58
-  views_display: 58 views
+  views_count: 60
+  views_display: 60 views
   is_pinned: false
 - title: 'The Win + X Secret: Instant Access to Windows 11 Admin Tools!'
   youtube_id: HS7dyfRiPhk
@@ -1487,8 +1487,8 @@ items:
   description: How to instantly recover from frozen displays, black screens, and graphical
     glitching without rebooting your PC or losing unsaved work.
   published_date: '2026-08-18'
-  views_count: 73
-  views_display: 73 views
+  views_count: 75
+  views_display: 75 views
   is_pinned: false
 - title: 'The #1 Windows Shortcut for Security'
   youtube_id: tjMnYPYN2B8
